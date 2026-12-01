@@ -1,3 +1,4 @@
+
 // ==============================
 // Custom style
 // ==============================
@@ -148,7 +149,7 @@ body:not([data-theme="dark"]) pre,
 body:not([data-theme="dark"]) pre code,
 [data-theme="light"] pre,
 [data-theme="light"] pre code {
-  background-color: #ffffff !important;
+  background-color: #FAF9F5 !important;
   color: #24292f !important;
 }
 
@@ -161,7 +162,7 @@ body:not([data-theme="dark"]) pre code,
 @media (prefers-color-scheme: light) {
   [data-theme="auto"] pre,
   [data-theme="auto"] pre code {
-    background-color: #ffffff !important;
+    background-color: #FAF9F5 !important;
     color: #24292f !important;
   }
 }
@@ -235,7 +236,7 @@ body:not([data-theme="dark"]) .highlight,
 body:not([data-theme="dark"]) .highlight pre,
 [data-theme="light"] .highlight,
 [data-theme="light"] .highlight pre {
-  background-color: #ffffff !important;
+  background-color: #FAF9F5 !important;
 }
 
 [data-theme="dark"] .highlight,
@@ -246,7 +247,7 @@ body:not([data-theme="dark"]) .highlight pre,
 @media (prefers-color-scheme: light) {
   [data-theme="auto"] .highlight,
   [data-theme="auto"] .highlight pre {
-    background-color: #ffffff !important;
+    background-color: #FAF9F5 !important;
   }
 }
 
@@ -680,6 +681,12 @@ body:not([data-theme="dark"]) .chroma .cm,
   font-style: italic !important;
 }
 
+// Dark theme punctuation: braces, parentheses, periods, etc.
+[data-theme="dark"] .highlight .p,
+[data-theme="dark"] .chroma .p {
+  color: #6272a4 !important;
+}
+
 // --- Auto theme (respects OS preference) ---
 
 @media (prefers-color-scheme: light) {
@@ -847,6 +854,12 @@ body:not([data-theme="dark"]) .chroma .cm,
   [data-theme="auto"] .chroma .cm {
     color: #6272a4 !important;
     font-style: italic !important;
+  }
+
+  // Auto theme punctuation when OS prefers dark mode.
+  [data-theme="auto"] .highlight .p,
+  [data-theme="auto"] .chroma .p {
+    color: #6272a4 !important;
   }
 }
 
